@@ -31,22 +31,20 @@ group, department, government, agency, or other legal entity within the boundari
 
 This Sample GiAI v1_1 Transferrable Ethical Commercial License will be terminated if the organization is rebranded, merged, or restructured, or if you violate International
 or Canadian Legal Restrictions on Software Development and Deployment, or if your nation violates fundamental human rights as described above. A Transferrable Ethical Commercial License
-grants the right to leverage the GiAI technology on internal and external projects, with an unmodified GiAI code base, deriving application extensions and enhancements by extending
-and incorporating the public interfaces of the covered unmodified GiAI General Public Licensed code. You have the right to include the unmodified GiAI code modules covered by the License
-as part of your delivered application.
+grants the right to leverage the GiAI technology on internal and external projects, with an potentially extended GiAI code base, deriving application extensions and enhancements by extending
+and incorporating the public interfaces of the covered unmodified GiAI [Library] General Public Licensed code covered by this License.  You may not alter the interfaces of the GiAI public
+interfaces; you must derive your customizations from them and implement your technology or application as an extension, not a replacement. You have the right to include the unmodified GiAI
+code modules covered by the License as part of your delivered application, as well as your modification extensions or keep them internal as you see fit.
 
 This Sample GiAI v1_1 Transferrable Ethical Commercial License will be transferred to the new organization if the organization is rebranded, merged, or restructured, provided that the new
 organization is no larger and serves no larger a customer base than the current organization. In the event that a larger organization or customer base is targetted by the rebranded organization,
-the terms of this License will have to be renegotiated to allow for the additional usage volume. This License will be terminated if you violate International or Canadian Legal Restrictions on
-Software Development and Deployment, or if your nation violates fundamental human rights as described above. A Transferrable Ethical Distribution License grants the right to leverage the GiAI
-technology on internal and external projects, with an potentially modified GiAI code base, deriving application extensions and enhancements by extending and incorporating the public and protected
-interfaces of the covered potentially modified GiAI v1_1 Library General Public Licensed code and GiAI v1_1 General Public Licensed code.  You have the right to include the potentially modified
-GiAI code modules covered by the License as part of your delivered application.  You are not required to publish your modifications, if any, to the GiAI code base, though it is greatly
-preferred if you do so.  The Ethical Transferrable Commercial License also grants the rights to transfer your Ethical Commercial Distribution License and Code Base to another entity of the
-same or smaller scope and scale of service provisioning and client community, divesting yourself of the asset (presumably at a profit to the organization.) If the transferee serves a larger
-community or is a larger organization, the terms of the license have to be renegotiated and adjusted accordingly. Once you have transferred an instanced of an Ethical Transferrable Commercial
-License to another entity, you no longer possess or can leverage that license, and if you have a code base you intend to maintain in the long term that had been covered by the Ethical
-Transferrable Commercial License you used to possess, you will need to negotiate for and purchase a replacement license to cover the existing code base and its modifications.
+the terms of this License will have to be renegotiated to allow for the additional usage volume. This License will be terminated if you or the new organization violate International or
+Canadian Legal Restrictions on Software Development and Deployment, or if your nation or that of the new organization violates fundamental human rights as described above. A Transferrable
+Ethical Distribution License grants the right to leverage the GiAI technology on internal and external projects, with an potentially extended GiAI code base, deriving application extensions
+and enhancements by extending and incorporating the public and protected interfaces of the covered GiAI v1_1 Library General Public Licensed code and GiAI v1_1 General Public Licensed code.
+You have the right to include the unmodified GiAI code modules covered by the License as part of your delivered application, along with your extensions to the code base.  You are not required
+to publish your extension, if any, to the GiAI code base, though it is greatly preferred if you do so. When you transfer your code base to the new organization, you divest yourself and your
+organization of both the Transferrable GiAI Ethical Commercial License and the code base covered by your License, presumably at a profit to your organization.
 
 This Sample GiAI v1_1 Transferrable Ethical Commercial License is available at the following URLs:
 
